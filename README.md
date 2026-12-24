@@ -15,7 +15,7 @@ Full-stack engineer with **3+ years** building production web and mobile softwar
 
 - 🏢 Before that: **Software Engineer at Sofrecom Tunisia** (Orange Group) on **Ulysse**, Orange France's FTTH fiber network platform, and on **C'PRO**, the CRM Orange France advisors use for business and SME customers
 
-- 👨‍💻 All of my projects are on [**my portfolio**](https://aymenghnia.vercel.app)
+- 👨‍💻 All of my projects are on [**My portfolio**](https://aymenghnia.vercel.app)
 
 - 💬 Ask me about **Angular, React, Next.js, Node.js, Symfony, Spring Boot, Flutter, Figma...**
 
