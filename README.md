@@ -1,4 +1,4 @@
-[![MasterHead](https://github.com/aymenghnia/aymenghnia/assets/51254451/45d17b31-e06f-47ad-a61f-42fb827c8774)](https://aymenghnia.vercel.app)
+[![Aymen Ghnia, Full-Stack Software Engineer](assets/banner.png)](https://aymenghnia.vercel.app)
 
 <h1 align="center">Hi 👋, I'm Aymen Ghnia</h1>
 <h3 align="center">Full-Stack Software Engineer based in Paris, France 🇫🇷 · from Tunisia 🇹🇳</h3>
