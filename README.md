@@ -75,4 +75,6 @@ Microsoft Azure Fundamentals (AZ-900) · TOEIC · ESB Entrepreneurship (Certipor
 
 <h3 align="left">Support:</h3>
 
-<p><a href="https://www.buymeacoffee.com/AymenGhnia"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="AymenGhnia" /></a></p><br><br>
+If my work helps you, you can make a donation:
+
+<p align="left"><a href="https://ko-fi.com/aymenghnia" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support me on Ko-fi" /></a></p>
